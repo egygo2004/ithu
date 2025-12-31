@@ -62,7 +62,7 @@ const MemoryEnvelopes: React.FC<MemoryEnvelopesProps> = ({ onComplete }) => {
                 <h2 className="text-5xl font-cursive text-burgundy mb-2"
                     style={{ textShadow: '0 2px 10px rgba(139,0,54,0.2)' }}
                 >
-                    ذكرياتنا معاً
+                    البوم 2025 📸
                 </h2>
                 <p className="text-burgundy/60 font-serif">اضغطي على الظروف لفتحها</p>
                 <div className="flex items-center justify-center gap-3 mt-4">
